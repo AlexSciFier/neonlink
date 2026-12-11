@@ -14,6 +14,8 @@
 
 NeonLink is a simple and open-source self-hosted bookmark service. It is lightweight, uses minimal dependencies, and is easy to install via Docker. Due to the low system requirements, this application is ideal for deployment on the RaspberryPI.
 
+[![Try it live](https://repospin.dev/badge.svg)](https://repospin.dev/r/alexscifier/neonlink)
+
 ## Features
 
 - Tags
